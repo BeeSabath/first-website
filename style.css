@@ -1,0 +1,128 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f9f2f2;
+  color: #000000;
+  padding: 40px;
+}
+
+.card p.is-active {
+  color: #00c853;
+  font-weight: 600;
+}
+
+/* Dark Mode */
+body.dark {
+  background-color: #121212;
+  color: #f4f4f4;
+}
+
+/* Dark toggle */
+.dark-toggle {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  text-decoration: none;
+  color: #00c853;
+  font-weight: 600;
+}
+
+/* Layout */
+.layout {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+}
+
+/* Header */
+.header {
+  max-width: 500px;
+  text-align: center;
+}
+
+/* Card */
+.card {
+  background-color: white;
+  max-width: 340px;
+  padding: 25px;
+  border-radius: 14px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+body.dark .card {
+  background-color: #1e1e1e;
+}
+
+/* Card content */
+.card img {
+  width: 200px;
+  margin-bottom: 20px;
+}
+
+.card h2 {
+  margin-bottom: 10px;
+}
+
+.card p {
+  text-align: center;
+}
+
+/* Actions */
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+  width: 100%;
+}
+
+.actions a {
+  display: block;
+  text-align: center;
+  padding: 10px;
+  background-color: #00c853;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+/* Counter */
+.counter {
+  margin-top: 30px;
+  text-align: center;
+}
+
+#count {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.counter-actions button {
+  padding: 10px 16px;
+  margin: 0 6px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Hidden */
+.hidden {
+  display: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .layout {
+    flex-direction: column;
+    gap: 40px;
+  }
+}
